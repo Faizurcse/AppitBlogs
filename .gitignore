@@ -1,0 +1,34 @@
+# Node.js dependencies
+/node_modules
+
+# Build output
+/.next
+/out
+/build
+
+# Production logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional: typescript build info
+*.tsbuildinfo
+next-env.d.ts
